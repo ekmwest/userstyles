@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Userstyles",
+  "version": "1.0.0",
+  "description": "Custom CSS for various sites.",
+  "content_scripts": [
+    {
+      "matches": ["*://gist.github.com/*"],
+      "css": ["sites/gist.github.com.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
